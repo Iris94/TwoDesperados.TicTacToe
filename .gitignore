@@ -42,5 +42,9 @@ Thumbs.db
 *.aab
 *.unitypackage
 
+# Editor and local files
+.vscode/
+*.slnx
+
 # Asset meta data should be tracked
 !Assets/**/*.meta
